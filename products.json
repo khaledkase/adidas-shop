@@ -1,0 +1,159 @@
+{
+    "_hinweis": "Preise werden als Zahlen (number) gespeichert, nicht als Strings. formatPrice() in utils.js übernimmt die Formatierung (€ + 2 Nachkommastellen).",
+    "damen": [
+        {
+            "name": "Runner Women",
+            "price": 89,
+            "img": "images/shoe1.png"
+        },
+        {
+            "name": "Sport Women",
+            "price": 99,
+            "img": "images/shoe2.png"
+        },
+        {
+            "name": "Flex Women",
+            "price": 95,
+            "img": "images/shoe7.png"
+        },
+        {
+            "name": "Air Women",
+            "price": 105,
+            "img": "images/shoe8.png"
+        },
+        {
+            "name": "Classic Women",
+            "price": 110,
+            "img": "images/shoe9.png"
+        },
+        {
+            "name": "Urban Women",
+            "price": 92,
+            "img": "images/shoe10.png"
+        },
+        {
+            "name": "Street Women",
+            "price": 98,
+            "img": "images/shoe11.png"
+        },
+        {
+            "name": "Pro Women",
+            "price": 120,
+            "img": "images/shoe12.png"
+        },
+        {
+            "name": "Light Women",
+            "price": 85,
+            "img": "images/shoe13.png"
+        },
+        {
+            "name": "RunX Women",
+            "price": 115,
+            "img": "images/shoe14.png"
+        }
+    ],
+    "herren": [
+        {
+            "name": "Runner Men",
+            "price": 110,
+            "img": "images/shoe3.png"
+        },
+        {
+            "name": "Classic Men",
+            "price": 120,
+            "img": "images/shoe4.png"
+        },
+        {
+            "name": "Flex Men",
+            "price": 108,
+            "img": "images/shoe15.png"
+        },
+        {
+            "name": "Air Men",
+            "price": 130,
+            "img": "images/shoe16.png"
+        },
+        {
+            "name": "Street Men",
+            "price": 115,
+            "img": "images/shoe17.png"
+        },
+        {
+            "name": "Urban Men",
+            "price": 112,
+            "img": "images/shoe18.png"
+        },
+        {
+            "name": "Pro Men",
+            "price": 140,
+            "img": "images/shoe19.png"
+        },
+        {
+            "name": "Light Men",
+            "price": 105,
+            "img": "images/shoe20.png"
+        },
+        {
+            "name": "RunX Men",
+            "price": 125,
+            "img": "images/shoe21.png"
+        },
+        {
+            "name": "SportX Men",
+            "price": 135,
+            "img": "images/shoe22.png"
+        }
+    ],
+    "kinder": [
+        {
+            "name": "Kids Light",
+            "price": 60,
+            "img": "images/shoe5.png"
+        },
+        {
+            "name": "Kids Fun",
+            "price": 55,
+            "img": "images/shoe6.png"
+        },
+        {
+            "name": "Kids Runner",
+            "price": 65,
+            "img": "images/shoe23.png"
+        },
+        {
+            "name": "Kids Sport",
+            "price": 70,
+            "img": "images/shoe24.png"
+        },
+        {
+            "name": "Kids Air",
+            "price": 75,
+            "img": "images/shoe25.png"
+        },
+        {
+            "name": "Kids Flex",
+            "price": 62,
+            "img": "images/shoe26.png"
+        },
+        {
+            "name": "Kids Urban",
+            "price": 68,
+            "img": "images/shoe27.png"
+        },
+        {
+            "name": "Kids Street",
+            "price": 66,
+            "img": "images/shoe28.png"
+        },
+        {
+            "name": "Kids Pro",
+            "price": 80,
+            "img": "images/shoe29.png"
+        },
+        {
+            "name": "Kids RunX",
+            "price": 72,
+            "img": "images/shoe30.png"
+        }
+    ]
+}
